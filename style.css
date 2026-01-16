@@ -1,0 +1,65 @@
+:root {
+    --admin-bar-height: 0px;
+    --orange-500: #f97316;
+    --orange-600: #ea580c;
+    --slate-800: #1e293b;
+    --slate-700: #334155;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.image-preview-container {
+    transition: transform 0.2s ease;
+}
+
+.image-preview-container:hover {
+    transform: scale(1.05);
+}
+
+.btn-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Animations */
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.image-upload-loading {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Accessibility */
+*:focus {
+    outline: 2px solid var(--orange-500);
+    outline-offset: 2px;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    #motorcycleGrid {
+        gap: 1rem;
+    }
+}
